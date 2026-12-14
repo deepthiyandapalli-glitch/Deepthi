@@ -1,0 +1,20 @@
+#creating dictionary
+student = {
+    "name": "max",
+    "age": 18,
+    "course": "CSE"
+}
+print(student) 
+
+#accessing dictionary
+print(student["name"]) #max
+print(student["age"]) #18
+
+#keys
+print(student.keys()) #dict_keys(['name', 'age'])
+
+#values
+print(student.values()) #dict_values(['ben', 18])
+
+#items
+print(student.items()) #{"name": "Satya", "age": 18}
